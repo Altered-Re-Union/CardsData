@@ -1,0 +1,78 @@
+Reference,DisplayWeb_en_US,DisplayWeb_fr_FR,DisplayWeb_es_ES,DisplayWeb_de_DE,DisplayWeb_it_IT,Description_en_US,Description_fr_FR,Description_es_ES,Description_de_DE,Description_it_IT
+AEROLITH,Aerolith,Aérolithe,Aerolito,Aerolit,Aerolite,,,,,
+AFTER_YOU,After You,Après vous,Después de ti,Nach dir,Dopo di te,End your turn as if you had played a card. You may still play cards later this Day.,Terminez votre tour comme si vous aviez joué une carte. Vous pouvez encore jouer des cartes plus tard ce Jour-ci.,"Termina tu turno como si hubieras jugado una carta. A lo largo del día actual, puedes jugar más cartas.","Beende deine Runde, als ob du eine Karte gespielt hättest. Du darfst auch später an diesem Tag noch eine Karte spielen.",Termina il tuo turno come se avessi giocato una carta. Puoi comunque giocare carte più avanti in questa giornata.
+ANCHORED,Anchored,Ancré,Anclaje,Verankert,Ancorato,"During Rest, I don't go to Reserve and I lose Anchored.","Au Repos, je ne vais pas en Réserve et je perds Ancré.","Durante el descanso, no voy a la reserva y pierdo anclaje.",Während der Ruhepause gehe ich nicht in die Reserve und verliere Verankert.,"Durante il riposo, non vado nella Riserva e perdo Ancorato."
+ANCHORED_CHA_P,Anchored,Ancrés,Anclaje,Verankert,Ancorato,,,,,
+ASCEND,Ascend,s'Élèvent,Ascienden,Aufsteigend,Ascendono,,,,,
+ASCENDED_P,Ascended,Élevées,Ascendidas,Aufgestiegen,Ascese,,,,,
+ASCENDED_S,Ascended,Élevée,Ascendida,Aufgestiegen,Ascesa,,,,,
+ASCENDED_Z,Ascended,Élevées,Ascendidas,Aufgestiegenen,Ascese,,,,,
+ASCENDS,Ascends,s'Élève,Asciende,Aufsteigend,Ascende,,,,,
+ASCEND_INF,Ascend,s'Élever,Ascender,Aufzusteigen,Ascendere,,,,,
+ASLEEP,Asleep,Endormi,Sueño,Schlafend,Dormiente,"During Dusk, ignore my statistics. During Rest, I don't go to Reserve and I lose Asleep.","Ignorez mes statistiques pendant le Crépuscule. Au Repos, je ne vais pas en Réserve et je perds Endormi.","Durante el anochecer, ignora mis estadísticas. Durante el descanso, no voy a la reserva y pierdo sueño.",Am Abend ignoriere meine Statistiken. Während der Ruhepause gehe ich nicht in die Reserve und verliere Schlafend.,"Durante il crepuscolo, ignora le mie statistiche. Durante il riposo, non vado nella Riserva e perdo Dormiente."
+AUGMENT,Augment,Amplifier,Aumentar,Erweitern,Accrescere,"If it has counters, it gains 1 more.","Si elle a des compteurs, elle en gagne 1 de plus.","Si tiene contadores, gana 1 más.","Falls sie Zähler hat, erhält sie 1 weiteren.","Se ha dei segnalini, ne ottiene 1 altro."
+AUGMENT_IMP,Augment,Amplifiez,Aumenta,Erweitere,Accresci,,,,,
+BB,,,,,,A boost is a +1/+1/+1 counter. Remove it when it leaves the Expedition zone.,Un boost est un compteur +1/+1/+1. Retirez-le lorsqu'il quitte la zone d'Expédition.,Un potenciador es un contador +1/+1/+1. Retíralo cuando abandone la zona de expedición.,"Eine Verstärkung ist ein +1/+1/+1-Zähler. Entferne sie, wenn sie die Expeditionszone verlässt.",Un rinforzo è un segnalino +1/+1/+1. Rimuovilo quando lascia l'area delle spedizioni.
+BOODA,Booda 2/2/2,2/2/2 Booda,Booda 2/2/2,Booda 2/2/2,Booda 2/2/2,,,,,
+BOOSTED,Boosted,Boosté,potenciado,Verstärkt,Rinforzato,,,,,
+BOOSTED_CHA_P,Boosted,Boostés,potenciados,Verstärkt,Rinforzato,,,,,
+BOOSTED_TKN_P,Boosted,Boostés,potenciadas,Verstärkt,Rinforzato,,,,,
+BRASSBUG,Brassbug 2/2/2,2/2/2 Scarabot,Bicholata 2/2/2,Blechkäfer 2/2/2,Ottonblatta 2/2/2,,,,,
+COMPLETED,Completed,Accomplie,Completada,Vollbracht,Eseguita,,,,,
+COMPLETED_LOW,Completed,Accomplie,completada,Vollbracht,eseguita,,,,,
+COOLDOWN,Cooldown,Rafraîchissement,Recuperación,Abkühlung,Raffreddamento,"If I go to Reserve after my effect resolves, exhaust me {T}.","Si je vais en Réserve une fois mon effet résolu, épuisez-moi {T}.","Si voy a la reserva después de que se resuelva mi efecto, agótame {T}.","Falls ich in die Reserve gehe, nachdem mein Effekt abgeklungen ist, erschöpfe mich {T}.","Se vado nella Riserva dopo che il mio effetto si è risolto, consumami {T}."
+DEFENDER,Defender,Défenseur,Defensor,Verteidiger,Difensore,My Expedition can't move forward during Dusk.,Mon Expédition ne peut pas avancer pendant le Crépuscule.,Mi expedición no puede avanzar durante el anochecer.,Meine Expedition kann sich am Abend nicht vorwärts bewegen.,La mia spedizione non può avanzare durante il crepuscolo.
+DEFENDER_CHA_P,Defender,Défenseurs,Defensores,Verteidiger,Difensore,,,,,
+DEFENDER_FS,Defender,Défenseuse,Defensora,Verteidigerin,Difensore,My Expedition can't move forward during Dusk.,Mon Expédition ne peut pas avancer pendant le Crépuscule.,Mi expedición no puede avanzar durante el anochecer.,Meine Expedition kann sich am Abend nicht vorwärts bewegen.,La mia spedizione non può avanzare durante il crepuscolo.
+DRAGON_SHADE,Dragon Shade 5/5/5,5/5/5 Reflet Draconique,Dragón del eco 5/5/5,Drachenecho 5/5/5,Spirito del Drago 5/5/5,,,,,
+DUE_TO_ASCENSION,due to Ascension,grâce à l'Élévation,por ascender,aufgrund von Aufsteigend,per via dell'Ascesa,,,,,
+ECHO,Echo 1/1/1,,ECHO,ECHO,ECHO,,,ECHO,ECHO,ECHO
+ETERNAL,Eternal,Éternel,Eterno,Ewig,Eterno,"During Rest, I don't go to Reserve.","Au Repos, je ne vais pas en Réserve.","Durante el descanso, no voy a la reserva.",Während der Ruhepause gehe ich nicht in die Reserve.,"Durante il riposo, non vado nella Riserva."
+ETERNAL_FS,Eternal,Éternelle,Eterna,Ewig,Eterno,"During Rest, I don't go to Reserve.","Au Repos, je ne vais pas en Réserve.","Durante el descanso, no voy a la reserva.",Während der Ruhepause gehe ich nicht in die Reserve.,"Durante il riposo, non vado nella Riserva."
+EXHAUSTED_RESUPPLIES,Exhausted Resupplies,Ravitaille Épuisé,reabastece y agota,Erschöpfter Nachschub,Rifornisce-Consuma,,,,,
+EXHAUSTED_RESUPPLY,Exhausted Resupply,Ravitaillez Épuisé,Reabastece y agota,Erschöpfter Nachschub,Rifornisci-Consuma,"Put the top card of your deck in Reserve, then exhaust it {T}.","Mettez la première carte de votre deck en Réserve, puis épuisez-la {T}.",Coloca la primera carta de tu mazo en la reserva y luego agótala {T}.,"Lege die oberste Karte deines Decks in die Reserve, dann erschöpfe sie {T}.","Metti la prima carta del tuo mazzo nella Riserva, poi consumala {T}."
+EXHAUSTED_RESUPPLY_INF,Exhausted Resupply,Ravitailler Épuisé,reabastecer y agotar,Erschöpfter Nachschub,Rifornire-Consumare,,,,,
+EXHAUSTED_RESUPPLY_LOW,Exhausted Resupply,Ravitaillez Épuisé,reabastece y agota,Erschöpfter Nachschub,Rifornisci-Consuma,,,,,
+FLEETING,Fleeting,Fugace,Fugacidad,Vergänglich,Fugace,Send me to Discard instead of Reserve after my effect resolves.,Envoyez-moi à la Défausse plutôt qu'en Réserve une fois mon effet résolu.,"Una vez resuelto mi efecto, envíame a la pila de descartes en lugar de a la reserva.","Lege mich auf die Ablage statt in die Reserve, nachdem mein Effekt abgeklungen ist.",Mandami negli Scarti invece che nella Riserva dopo che il mio effetto si è risolto.
+FLEETING_CHAR,Fleeting,Fugace,Fugacidad,Vergänglich,Fugace,"If I would be sent to Reserve, discard me instead.","Si je devais être envoyé en Réserve, défaussez-moi à la place.","Si fuese a ir a la reserva, en vez de eso, descártame.","Falls ich in die Reserve geschickt werden soll, lege mich stattdessen ab.","Se sto per finire nella Riserva, scartami invece."
+FLEETING_CHA_P,Fleeting,Fugaces,Fugacidad,Vergängliche,Fugaci,,,,,
+GIFT,Gift,Don,Regalo,Geschenk,Regalo,,,,,
+GIGANTIC,Gigantic,Gigantesque,Gigante,Gigantisch,Colossale,I am considered present in each of your Expeditions.,Je suis considéré présent dans chacune de vos Expéditions.,Estoy presente en todas tus expediciones.,Ich werde in jeder deiner Expeditionen als anwesend betrachtet.,Considerami presente in ciascuna delle tue spedizioni.
+GIGANTIC_CHA_P,Gigantic,,Gigante,Gigantisch,Colossale,,,,,
+GIGANTIC_TKN_P,Gigantic,Gigantesques,Gigante,Gigantisch,Colossale,,,,,
+HALUA,Halua 2/2/2,2/2/2 Halua,Halua 2/2/2,Halua 2/2/2,Halua 2/2/2,,,,,
+IN_CONTACT,In Contact,En Contact,En contacto,in Kontakt,In contatto,,,,,
+MANASEED,Manaseed,Graine de Mana,Semilla de maná,Manasaaten,Seme di Mana,,,,,
+MANA_MOTH,Mana Moth 2/2/2,2/2/2 Phalène de Mana,Polilla de maná 2/2/2,Mana-Motte 2/2/2,Falena di Mana 2/2/2,,,,,
+MAW,Maw 0/0/0,0/0/0 Maw,Fauces 0/0/0,Schlund 0/0/0,Fauce 0/0/0,,,,,
+ORDIS_RECRUIT,Ordis Recruit 1/1/1,1/1/1 Recrue Ordis,Recluta de Ordis 1/1/1,Ordis-Rekrut 1/1/1,Recluta Ordis 1/1/1,,,,,
+RESUPPLIES,Resupplies,Ravitaille,reabastece,Nachschub,Rifornisce,,,,,
+RESUPPLY,Resupply,Ravitaillez,Reabastece,Nachschub,Rifornisci,Put the top card of your deck in Reserve.,Mettez la première carte de votre deck en Réserve.,Coloca la primera carta de tu mazo en la reserva.,Lege die oberste Karte deines Decks in die Reserve.,Metti la prima carta del tuo mazzo nella Riserva.
+RESUPPLY_INF,Resupply,Ravitailler,reabastecer,Nachschub,Rifornire,Put the top card of your deck in Reserve.,Mettez la première carte de votre deck en Réserve.,Coloca la primera carta de tu mazo en la reserva.,Lege die oberste Karte deines Decks in die Reserve.,Metti la prima carta del tuo mazzo nella Riserva.
+RESUPPLY_LOW,Resupply,Ravitaillez,reabastece,Nachschub,Rifornisci,Put the top card of your deck in Reserve.,Mettez la première carte de votre deck en Réserve.,Coloca la primera carta de tu mazo en la reserva.,Lege die oberste Karte deines Decks in die Reserve.,Metti la prima carta del tuo mazzo nella Riserva.
+RESUPPLY_T,Resupply,Ravitaille,reabastezca,Nachschub,Rifornisce,,,,,
+RESUPPLY_THEY_S,Resupply,Ravitaille,reabastece,Nachschub,Rifornisce,,,,,
+RUSH,Rush,Foncer,Presionar,Forcieren,Incalzare,,,,,
+RUST,Rust 0/0/0,"0/0/0 Rust ",Ferros 0/0/0,Rost 0/0/0,Ruggine 0/0/0,,,,,
+SABOTAGE,Sabotage,Sabotez,Sabotea,Sabotage,Sabota,Discard up to one target card from a Reserve.,Défaussez jusqu'à une carte ciblée d'une Réserve.,Descarta hasta una carta objetivo de una reserva.,Lege bis zu eine Karte deiner Wahl aus einer Reserve ab.,Scarta fino a una carta bersaglio da una Riserva.
+SABOTAGE_INF,Sabotage,Saboter,Sabotear,Sabotage,Sabotare,,,,,
+SABOTAGE_LOW,Sabotage,Sabotez,sabotea,Sabotage,Sabota,,,,,
+SCOUT_1,Scout,Repérage,Explorar,Spähen,Esploratore,"You may play me from hand for {1} with ""{h} Send me to Reserve"".",Vous pouvez me jouer de votre main pour {1} avec «{h} Envoyez-moi en Réserve ».,Puedes jugarme desde la mano por {1} con «{h} Envíame a la reserva».,Du darfst mich für {1} mit „{h} Schicke mich in die Reserve“ aus der Hand spielen.,"Puoi giocarmi dalla mano per {1} con ""{h} Mandami nella Riserva""."
+SCOUT_2,Scout,Repérage,Explorar,Spähen,Esploratore,"You may play me from hand for {2} with ""{h} Send me to Reserve"".",Vous pouvez me jouer de votre main pour {2} avec «{h} Envoyez-moi en Réserve ».,Puedes jugarme desde la mano por {2} con «{h} Envíame a la reserva».,Du darfst mich für {2} mit „{h} Schicke mich in die Reserve“ aus der Hand spielen.,"Puoi giocarmi dalla mano per {2} con ""{h} Mandami nella Riserva""."
+SCOUT_3,Scout,Repérage,Explorar,Spähen,Esploratore,"You may play me from hand for {3} with ""{h} Send me to Reserve"".",Vous pouvez me jouer de votre main pour {3} avec «{h} Envoyez-moi en Réserve ».,Puedes jugarme desde la mano por {3} con «{h} Envíame a la reserva».,Du darfst mich für {3} mit „{h} Schicke mich in die Reserve“ aus der Hand spielen.,"Puoi giocarmi dalla mano per {3} con ""{h} Mandami nella Riserva""."
+SCOUT_4,Scout,Repérage,Explorar,Spähen,Esploratore,"You may play me from hand for {4} with ""{h} Send me to Reserve"".",Vous pouvez me jouer de votre main pour {4} avec «{h} Envoyez-moi en Réserve ».,Puedes jugarme desde la mano por {4} con «{h} Envíame a la reserva».,Du darfst mich für {4} mit „{h} Schicke mich in die Reserve“ aus der Hand spielen.,"Puoi giocarmi dalla mano per {4} con ""{h} Mandami nella Riserva""."
+SEASONED,Seasoned,Aguerri,Avezado,Erfahren,Temprato,I keep my boosts when I go to Reserve.,Je conserve mes boosts lorsque je vais en Réserve.,Mantengo mis potenciadores cuando voy a la reserva.,"Ich behalte meine Verstärkungen, wenn ich in die Reserve gehe.",Mantengo i miei rinforzi quando vado nella Riserva.
+SEASONED_CHA_P,Seasoned,Aguerris,Avezados,Erfahren,Temprato,,,,,
+SEASONED_ME_FS,Seasoned,Aguerrie,Avezada,Erfahren,Temprato,I keep my boosts when I go to Reserve.,Je conserve mes boosts lorsque je vais en Réserve.,Mantengo mis potenciadores cuando voy a la reserva.,"Ich behalte meine Verstärkungen, wenn ich in die Reserve gehe.",Mantengo i miei rinforzi quando vado nella Riserva.
+SHIFT,Shift 1/1/1,,SHIFT,SHIFT,SHIFT,,,SHIFT,SHIFT,SHIFT
+SIGNATURE_TOKEN,Signature token,,SIGNATURE_TOKEN,SIGNATURE_TOKEN,SIGNATURE_TOKEN,,,SIGNATURE_TOKEN,SIGNATURE_TOKEN,SIGNATURE_TOKEN
+TEMPLE,Temple,,TEMPLE,TEMPLE,TEMPLE,,,TEMPLE,TEMPLE,TEMPLE
+TOOT,Toot 1/1/1,,TOOT,TOOT,TOOT,,,TOOT,TOOT,TOOT
+TOUGH_1,Tough 1,Coriace 1,Resistencia 1,Robust 1,Tenace 1,Opponents must pay {1} to target me.,Vos adversaires doivent payer {1} pour me cibler.,Los oponentes tienen que pagar {1} para hacerme objetivo.,"Gegner müssen {1} zahlen, um mich anzuvisieren.",Gli avversari devono pagare {1} per scegliermi come bersaglio.
+TOUGH_2,Tough 2,Coriace 2,Resistencia 2,Robust 2,Tenace 2,Opponents must pay {2} to target me.,Vos adversaires doivent payer {2} pour me cibler.,Los oponentes tienen que pagar {2} para hacerme objetivo.,"Gegner müssen {2} zahlen, um mich anzuvisieren.",Gli avversari devono pagare {2} per scegliermi come bersaglio.
+TOUGH_CHA_P_1,Tough 1,Coriaces 1,Resistencia 1,Robust 1,Tenace 1,,,,,
+TOUGH_CHA_P_2,Tough 2,Coriaces 2,Resistencia 2,Robust 2,Tenace 2,,,,,
+TOUGH_CHA_P_5,Tough 5,Coriaces 5,Resistencia 5,Robust 5,Tenace 5,,,,,
+TOUGH_FS_X,Tough X,Coriace X,Resistencia X,Robust X,Tenace X,,,,,
+TOUGH_X,Tough X,Coriace X,Resistencia X,Robust X,Tenace X,Opponents must pay {X} to target me.,Vos adversaires doivent payer {X} pour me cibler.,Los oponentes tienen que pagar {X} para hacerme objetivo.,"Gegner müssen {X} zahlen, um mich anzuvisieren.",Gli avversari devono pagare {X} per scegliermi come bersaglio.
+WOOLLYBACK,Woollyback 1/1/1,Dotouffu 1/1/1,Lanudo 1/1/1,Wollrücken 1/1/1,Lanuvola 1/1/1,,,,,

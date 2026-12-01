@@ -1,0 +1,374 @@
+{
+  "shared": {
+    "banned": [],
+    "suspended": [
+      "AX_17_R1",
+      "AX_53_C",
+      "AX_58_C",
+      "AX_58_R1",
+      "AX_81_C",
+      "AX_81_R2",
+      "BR_06_C",
+      "BR_06_R1",
+      "BR_34_C",
+      "BR_34_R1",
+      "OR_27_R1",
+      "OR_27_R2",
+      "YZ_11_R2"
+    ]
+  },
+  "formats": [
+    {
+      "code": "sandbox",
+      "label": "Sandbox",
+      "maxCards": 100,
+      "minCards": 4,
+      "allowBanned": true,
+      "allowedSets": [
+        "CORE",
+        "COREKS",
+        "BISE",
+        "ALIZE",
+        "CYCLONE",
+        "DUSTER",
+        "DUSTEROP",
+        "DUSTERTOP",
+        "DUSTERCB",
+        "TCS3",
+        "WCQ25",
+        "WCS26",
+        "WCS25",
+        "JUDGE",
+        "WCF25",
+        "MUSUBI",
+        "EOLE",
+        "EOLETOP",
+        "EOLEOP",
+        "EOLECB"
+      ],
+      "maxFactions": null,
+      "forbiddenSets": [
+        "FUGUE"
+      ],
+      "allowSuspended": true,
+      "banned": [],
+      "suspended": []
+    },
+    {
+      "code": "test",
+      "label": "Test",
+      "hidden": true,
+      "maxCards": 100,
+      "minCards": 4,
+      "allowBanned": true,
+      "allowedSets": [
+        "CORE",
+        "COREKS",
+        "BISE",
+        "ALIZE",
+        "CYCLONE",
+        "DUSTER",
+        "DUSTEROP",
+        "DUSTERTOP",
+        "DUSTERCB",
+        "TCS3",
+        "WCQ25",
+        "WCS26",
+        "WCS25",
+        "JUDGE",
+        "WCF25",
+        "MUSUBI",
+        "EOLE",
+        "EOLETOP",
+        "EOLEOP",
+        "EOLECB",
+        "FUGUE"
+      ],
+      "maxFactions": null,
+      "allowSuspended": true,
+      "banned": [],
+      "suspended": []
+    },
+    {
+      "code": "nuc",
+      "label": "NUC",
+      "aliases": [
+        "no_unique"
+      ],
+      "maxCards": 59,
+      "maxRares": 15,
+      "minCards": 39,
+      "maxExalted": 3,
+      "maxUniques": 0,
+      "allowedSets": [
+        "CORE",
+        "COREKS",
+        "BISE",
+        "ALIZE",
+        "CYCLONE",
+        "DUSTER",
+        "DUSTEROP",
+        "DUSTERTOP",
+        "DUSTERCB",
+        "TCS3",
+        "WCQ25",
+        "WCS26",
+        "WCS25",
+        "JUDGE",
+        "WCF25",
+        "MUSUBI",
+        "EOLE",
+        "EOLETOP",
+        "EOLEOP",
+        "EOLECB"
+      ],
+      "forbiddenSets": [
+        "FUGUE"
+      ],
+      "maxCopiesPerFamily": 3,
+      "banned": [],
+      "suspended": []
+    },
+    {
+      "code": "standard",
+      "label": "Standard",
+      "maxCards": 59,
+      "maxRares": 15,
+      "minCards": 39,
+      "maxExalted": 3,
+      "maxUniques": 3,
+      "allowedSets": [
+        "CORE",
+        "COREKS",
+        "BISE",
+        "ALIZE",
+        "CYCLONE",
+        "DUSTER",
+        "DUSTEROP",
+        "DUSTERTOP",
+        "DUSTERCB",
+        "TCS3",
+        "WCQ25",
+        "WCS26",
+        "WCS25",
+        "JUDGE",
+        "WCF25",
+        "MUSUBI",
+        "EOLE",
+        "EOLETOP",
+        "EOLEOP",
+        "EOLECB"
+      ],
+      "forbiddenSets": [
+        "FUGUE"
+      ],
+      "uniqueSingleCopy": true,
+      "maxCopiesPerFamily": 3,
+      "banned": [],
+      "suspended": []
+    },
+    {
+      "code": "frontier",
+      "label": "Frontier",
+      "maxCards": 59,
+      "maxRares": 15,
+      "minCards": 39,
+      "maxExalted": 3,
+      "maxUniques": 3,
+      "allowedSets": [
+        "CORE",
+        "COREKS",
+        "BISE",
+        "ALIZE",
+        "CYCLONE",
+        "DUSTER",
+        "DUSTEROP",
+        "DUSTERTOP",
+        "DUSTERCB",
+        "TCS3",
+        "WCQ25",
+        "WCS26",
+        "WCS25",
+        "JUDGE",
+        "WCF25",
+        "MUSUBI",
+        "EOLE",
+        "EOLETOP",
+        "EOLEOP",
+        "EOLECB"
+      ],
+      "forbiddenSets": [
+        "FUGUE"
+      ],
+      "uniqueSingleCopy": true,
+      "maxCopiesPerFamily": 3,
+      "banned": [],
+      "suspended": [],
+      "seasons": [
+        {
+          "code": "S1",
+          "label": "Saison 1",
+          "start": "2026-07-19T22:00:00+00:00",
+          "end": "2026-08-16T22:00:00+00:00",
+          "uniqueAllowlist": "frontier.s01.json",
+          "banned": [],
+          "suspended": []
+        },
+        {
+          "code": "S2",
+          "label": "Saison 2",
+          "start": "2026-08-16T22:00:00+00:00",
+          "end": "2026-09-28T22:00:00+00:00",
+          "uniqueAllowlist": "frontier.s02.json",
+          "banned": [],
+          "suspended": []
+        },
+        {
+          "code": "S3",
+          "label": "Saison 3",
+          "start": "2026-09-28T22:00:00+00:00",
+          "end": "2026-11-09T23:00:00+00:00",
+          "uniqueAllowlist": "frontier.s03.json",
+          "banned": [],
+          "suspended": []
+        },
+        {
+          "code": "S4",
+          "label": "Saison 4",
+          "start": "2026-11-09T23:00:00+00:00",
+          "end": "2026-11-23T23:00:00+00:00",
+          "uniqueAllowlist": "frontier.s04.json",
+          "banned": [],
+          "suspended": []
+        },
+        {
+          "code": "S5",
+          "label": "Saison 5",
+          "start": "2026-11-23T23:00:00+00:00",
+          "uniqueAllowlist": "frontier.s05.json",
+          "banned": [],
+          "suspended": []
+        }
+      ]
+    },
+    {
+      "code": "singleton",
+      "label": "Singleton",
+      "maxCards": 79,
+      "minCards": 59,
+      "maxUniques": 3,
+      "allowedSets": [
+        "CORE",
+        "COREKS",
+        "BISE",
+        "ALIZE",
+        "CYCLONE",
+        "DUSTER",
+        "DUSTEROP",
+        "DUSTERTOP",
+        "DUSTERCB",
+        "TCS3",
+        "WCQ25",
+        "WCS26",
+        "WCS25",
+        "JUDGE",
+        "WCF25",
+        "MUSUBI",
+        "EOLE",
+        "EOLETOP",
+        "EOLEOP",
+        "EOLECB"
+      ],
+      "forbiddenSets": [
+        "FUGUE"
+      ],
+      "maxCopiesPerFamily": 3,
+      "maxCopiesPerRarity": 1,
+      "uniqueLimitsByHero": {
+        "3": [
+          "teija",
+          "kojo",
+          "basira",
+          "sigismar",
+          "nevenka",
+          "fen",
+          "treyst"
+        ],
+        "4": [
+          "subhash",
+          "isaree",
+          "atsadi",
+          "arjun",
+          "kauri",
+          "rin",
+          "zhen",
+          "akesha"
+        ],
+        "5": [
+          "sierra",
+          "sol",
+          "auraq",
+          "nadir",
+          "waru",
+          "gulrang",
+          "lindiwe",
+          "afanas",
+          "moyo"
+        ]
+      },
+      "banned": [],
+      "suspended": []
+    },
+    {
+      "code": "singleton_nuc",
+      "label": "Singleton NUC",
+      "aliases": [
+        "singleton_no_unique"
+      ],
+      "maxCards": 79,
+      "minCards": 59,
+      "maxUniques": 0,
+      "allowedSets": [
+        "CORE",
+        "COREKS",
+        "BISE",
+        "ALIZE",
+        "CYCLONE",
+        "DUSTER",
+        "DUSTEROP",
+        "DUSTERTOP",
+        "DUSTERCB",
+        "TCS3",
+        "WCQ25",
+        "WCS26",
+        "WCS25",
+        "JUDGE",
+        "WCF25",
+        "MUSUBI",
+        "EOLE",
+        "EOLETOP",
+        "EOLEOP",
+        "EOLECB"
+      ],
+      "forbiddenSets": [
+        "FUGUE"
+      ],
+      "maxCopiesPerFamily": 3,
+      "maxCopiesPerRarity": 1,
+      "banned": [],
+      "suspended": []
+    },
+    {
+      "code": "sealed",
+      "label": "Sealed",
+      "special": "sealed",
+      "maxCards": null,
+      "minCards": 29,
+      "allowBanned": true,
+      "maxFactions": 3,
+      "allowSuspended": true,
+      "banned": [],
+      "suspended": []
+    }
+  ]
+}
