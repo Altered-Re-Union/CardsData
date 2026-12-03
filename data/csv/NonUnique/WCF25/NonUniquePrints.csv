@@ -1,7 +1,7 @@
-Id,Reference,CardFamilyId,SetReference,FactionReference,RarityReference,ProductReference,ArtistId,CollectorNumberFormatted,SerializedNumber,IsPublic,IsSuspended,IsErrated,IsBanned,IsExclusive,IsOwnerless,IsSerialized,FOREST_POWER,MAIN_COST,MOUNTAIN_POWER,OCEAN_POWER,PERMANENT,RECALL_COST,RESERVE
-3358,ALT_WCF25_P_BR_01_C,43,WCF25,BR,C,P,5,WCF25-02-H-EN,,1,0,0,0,1,0,0,,,,,,,
-3359,ALT_WCF25_P_AX_01_C,69,WCF25,AX,C,P,13,WCF25-01-H-EN,,1,0,0,0,1,0,0,,,,,,,
-3360,ALT_WCF25_P_LY_01_C,121,WCF25,LY,C,P,16,WCF25-03-H-EN,,1,0,0,0,1,0,0,,,,,,,
-3361,ALT_WCF25_P_OR_01_C,52,WCF25,OR,C,P,26,WCF25-05-H-EN,,1,0,1,0,1,0,0,,,,,,,
-3362,ALT_WCF25_P_MU_01_C,200,WCF25,MU,C,P,7,WCF25-04-H-EN,,1,0,0,0,1,0,0,,,,,,,
-3363,ALT_WCF25_P_YZ_01_C,87,WCF25,YZ,C,P,5,WCF25-06-H-EN,,1,0,0,0,1,0,0,,,,,,,
+Id,Reference,CardFamilyId,SetReference,FactionReference,RarityReference,ProductReference,ArtistId,CollectorNumberFormatted,SerializedNumber,IsPublic,IsSuspended,IsErrated,IsBanned,IsOwnerless,IsSerialized,FOREST_POWER,MAIN_COST,MOUNTAIN_POWER,OCEAN_POWER,PERMANENT,RECALL_COST,RESERVE
+3358,ALT_WCF25_P_BR_01_C,43,WCF25,BR,C,P,5,WCF25-02-H-EN,,1,0,0,0,0,0,,,,,,,
+3359,ALT_WCF25_P_AX_01_C,69,WCF25,AX,C,P,13,WCF25-01-H-EN,,1,0,0,0,0,0,,,,,,,
+3360,ALT_WCF25_P_LY_01_C,121,WCF25,LY,C,P,16,WCF25-03-H-EN,,1,0,0,0,0,0,,,,,,,
+3361,ALT_WCF25_P_OR_01_C,52,WCF25,OR,C,P,26,WCF25-05-H-EN,,1,0,0,0,0,0,,,,,,,
+3362,ALT_WCF25_P_MU_01_C,200,WCF25,MU,C,P,7,WCF25-04-H-EN,,1,0,0,0,0,0,,,,,,,
+3363,ALT_WCF25_P_YZ_01_C,87,WCF25,YZ,C,P,5,WCF25-06-H-EN,,1,0,0,0,0,0,,,,,,,

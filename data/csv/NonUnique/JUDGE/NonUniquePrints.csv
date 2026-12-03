@@ -1,2 +1,2 @@
-Id,Reference,CardFamilyId,SetReference,FactionReference,RarityReference,ProductReference,ArtistId,CollectorNumberFormatted,SerializedNumber,IsPublic,IsSuspended,IsErrated,IsBanned,IsExclusive,IsOwnerless,IsSerialized,FOREST_POWER,MAIN_COST,MOUNTAIN_POWER,OCEAN_POWER,PERMANENT,RECALL_COST,RESERVE
-3333,ALT_JUDGE_P_OR_16_R1,276,JUDGE,OR,R,P,15,JUDGE-01-R-EN,,1,0,0,0,1,0,0,2,2,2,2,,2,
+Id,Reference,CardFamilyId,SetReference,FactionReference,RarityReference,ProductReference,ArtistId,CollectorNumberFormatted,SerializedNumber,IsPublic,IsSuspended,IsErrated,IsBanned,IsOwnerless,IsSerialized,FOREST_POWER,MAIN_COST,MOUNTAIN_POWER,OCEAN_POWER,PERMANENT,RECALL_COST,RESERVE
+3333,ALT_JUDGE_P_OR_16_R1,276,JUDGE,OR,R,P,15,JUDGE-01-R-EN,,1,0,0,0,0,0,2,2,2,2,,2,

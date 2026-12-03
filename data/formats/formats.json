@@ -1,22 +1,4 @@
 {
-  "shared": {
-    "banned": [],
-    "suspended": [
-      "AX_17_R1",
-      "AX_53_C",
-      "AX_58_C",
-      "AX_58_R1",
-      "AX_81_C",
-      "AX_81_R2",
-      "BR_06_C",
-      "BR_06_R1",
-      "BR_34_C",
-      "BR_34_R1",
-      "OR_27_R1",
-      "OR_27_R2",
-      "YZ_11_R2"
-    ]
-  },
   "formats": [
     {
       "code": "sandbox",
@@ -127,7 +109,22 @@
       ],
       "maxCopiesPerFamily": 3,
       "banned": [],
-      "suspended": []
+      "suspended": [
+        "AX_17_R1",
+        "AX_53_C",
+        "AX_58_C",
+        "AX_58_R1",
+        "AX_81_C",
+        "AX_81_R2",
+        "BR_06_C",
+        "BR_06_R1",
+        "BR_34_C",
+        "BR_34_R1",
+        "LY_29",
+        "OR_27_R1",
+        "OR_27_R2",
+        "YZ_11_R2"
+      ]
     },
     {
       "code": "standard",
@@ -165,7 +162,22 @@
       "uniqueSingleCopy": true,
       "maxCopiesPerFamily": 3,
       "banned": [],
-      "suspended": []
+      "suspended": [
+        "AX_17_R1",
+        "AX_53_C",
+        "AX_58_C",
+        "AX_58_R1",
+        "AX_81_C",
+        "AX_81_R2",
+        "BR_06_C",
+        "BR_06_R1",
+        "BR_34_C",
+        "BR_34_R1",
+        "LY_29",
+        "OR_27_R1",
+        "OR_27_R2",
+        "YZ_11_R2"
+      ]
     },
     {
       "code": "frontier",
@@ -203,7 +215,22 @@
       "uniqueSingleCopy": true,
       "maxCopiesPerFamily": 3,
       "banned": [],
-      "suspended": [],
+      "suspended": [
+        "AX_17_R1",
+        "AX_53_C",
+        "AX_58_C",
+        "AX_58_R1",
+        "AX_81_C",
+        "AX_81_R2",
+        "BR_06_C",
+        "BR_06_R1",
+        "BR_34_C",
+        "BR_34_R1",
+        "LY_29",
+        "OR_27_R1",
+        "OR_27_R2",
+        "YZ_11_R2"
+      ],
       "seasons": [
         {
           "code": "S1",
@@ -317,7 +344,22 @@
         ]
       },
       "banned": [],
-      "suspended": []
+      "suspended": [
+        "AX_17_R1",
+        "AX_53_C",
+        "AX_58_C",
+        "AX_58_R1",
+        "AX_81_C",
+        "AX_81_R2",
+        "BR_06_C",
+        "BR_06_R1",
+        "BR_34_C",
+        "BR_34_R1",
+        "LY_29",
+        "OR_27_R1",
+        "OR_27_R2",
+        "YZ_11_R2"
+      ]
     },
     {
       "code": "singleton_nuc",
@@ -356,7 +398,22 @@
       "maxCopiesPerFamily": 3,
       "maxCopiesPerRarity": 1,
       "banned": [],
-      "suspended": []
+      "suspended": [
+        "AX_17_R1",
+        "AX_53_C",
+        "AX_58_C",
+        "AX_58_R1",
+        "AX_81_C",
+        "AX_81_R2",
+        "BR_06_C",
+        "BR_06_R1",
+        "BR_34_C",
+        "BR_34_R1",
+        "LY_29",
+        "OR_27_R1",
+        "OR_27_R2",
+        "YZ_11_R2"
+      ]
     },
     {
       "code": "sealed",
