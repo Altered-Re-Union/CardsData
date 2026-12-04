@@ -108,9 +108,7 @@
         "FUGUE"
       ],
       "maxCopiesPerFamily": 3,
-      "banned": [
-        "YZ_05_U"
-      ],
+      "banned": [],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
@@ -218,9 +216,7 @@
       ],
       "uniqueSingleCopy": true,
       "maxCopiesPerFamily": 3,
-      "banned": [
-        "YZ_05_U"
-      ],
+      "banned": [],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
@@ -405,9 +401,7 @@
       ],
       "maxCopiesPerFamily": 3,
       "maxCopiesPerRarity": 1,
-      "banned": [
-        "YZ_05_U"
-      ],
+      "banned": [],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
