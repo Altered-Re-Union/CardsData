@@ -108,7 +108,9 @@
         "FUGUE"
       ],
       "maxCopiesPerFamily": 3,
-      "banned": [],
+      "banned": [
+        "YZ_05_U"
+      ],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
@@ -161,7 +163,9 @@
       ],
       "uniqueSingleCopy": true,
       "maxCopiesPerFamily": 3,
-      "banned": [],
+      "banned": [
+        "YZ_05_U"
+      ],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
@@ -214,7 +218,9 @@
       ],
       "uniqueSingleCopy": true,
       "maxCopiesPerFamily": 3,
-      "banned": [],
+      "banned": [
+        "YZ_05_U"
+      ],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
@@ -343,7 +349,9 @@
           "moyo"
         ]
       },
-      "banned": [],
+      "banned": [
+        "YZ_05_U"
+      ],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
@@ -397,7 +405,9 @@
       ],
       "maxCopiesPerFamily": 3,
       "maxCopiesPerRarity": 1,
-      "banned": [],
+      "banned": [
+        "YZ_05_U"
+      ],
       "suspended": [
         "AX_17_R1",
         "AX_53_C",
